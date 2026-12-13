@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./tailwind.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body class="flex flex-col min-h-screen"> 
+
+
+    <div class="header  text-white  h-16  text-center  bg-cyan-400 flex flex-row justify-between p-3">
+        <h1 class=" text-[24px] font-bold">GAME</h1>
+        <button id="mode" class="text-[24px]">🔆</button>
+    </div>
+
+
+    <div id="main" class="main flex-1">
+
+        <div class="class pt-8">
+
+            <div class="mt-8 flex  justify-evenly items-center h-36 ">
+                <div class="text-center"><div id="user_box"  class="div h-32 w-32 md:h-40 md:w-40 lg:h-44 lg:w-44  bg-gray-500 border-4 rounded-full flex flex-col"></div> <h1 class="text-xl">USER DESSION</h1></div>
+                <div class="text-center"><div id="comp_box"  class="div h-32 w-32 md:h-40 md:w-40 lg:h-44 lg:w-44 bg-gray-500  border-4 rounded-full"></div> <h1 class="text-xl ">COMP DESSION</h1> </div>
+            </div>
+
+            <div class="div  ">
+
+                <div class="flex p-8 justify-center">
+                    <div  class="h-32 w-64 md:h-40 md:w-72 bg-gray-500 border-4 rounded-2xl text-center flex items-center">
+                        <h1 id="result_Box" class="text-5xl w-full">WINNER</h1>
+                    </div>
+                </div>
+                <div class=" flex mt-6 justify-evenly">
+                    <div id="rock" class="C2 h-24 w-24 md:h-32 md:w-32 lg:h-36 lg:w-36 bg-gray-500 border-4 rounded-full cursor-pointer select-none transition-all">
+                        <img src="./images/rock.png" alt="Rock">
+                    </div>
+                    <div id="paper" class="C2 h-24 w-24 md:h-32 md:w-32 lg:h-36 lg:w-36 bg-gray-500 border-4 rounded-full">
+                        <img src="./images/paper.png" alt="">
+                    </div>
+                    <div id="scissors" class="C2 h-24 w-24 md:h-32 md:w-32 lg:h-36 lg:w-36 bg-gray-500 border-4 rounded-full overflow-hidden">
+                        <img class="" src="./images/sci.png" alt="">
+                    </div>
+                </div>
+
+
+
+            </div>
+            
+            <div class="flex justify-center flex-col p-10">
+                <h1 class="text-center text-5xl p-5">SCORE</h1>
+                <div class="flex justify-between p-7">
+            
+                    <div id="usBox" class="h-28 w-28 md:h-36 md:w-36 lg:h-40  lg:w-40 bg-gray-500 border-4 rounded-2xl text-center flex flex-col items-center justify-evenly">
+                    <h1 id="userScore" class="text-6xl md:text-8xl lg:text-9xl">0</h1>
+                    <h3>PLAYER</h3>
+                </div>
+              
+                <div id="csBox"  class="h-28 w-28 md:h-36 md:w-36 lg:h-40 lg:w-40 bg-gray-500 border-4 rounded-2xl text-center flex flex-col items-center justify-evenly">
+                    <h1 id="compScore" class="text-6xl md:text-8xl lg:text-9xl">0</h1>
+                    <h3>COMPUTER</h3>
+                </div>
+            </div>
+            </div>
+
+        </div>
+</div>
+
+
+    <div class="footer"></div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
